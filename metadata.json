@@ -1,0 +1,5 @@
+{
+  "name": "OFPPT Room Manager",
+  "description": "A comprehensive training room management platform for OFPPT ISTA Souk Sebt with role-based access, room scheduling, and reporting.",
+  "requestFramePermissions": []
+}
